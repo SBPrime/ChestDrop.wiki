@@ -58,11 +58,21 @@ All kits are stored in **kits.json** file. File structure:
             "displayName": "THE KIT DISPLAY NAME",
             "world": "THE KIT REGION WORLD",
             "region": [MIN_X, MIN_Z, MAX_X, MAX_Z],
-            
-            
-            
-            
-            
+            "interval": <KIT DROP INTERVAL IN SECONDS>,
+            "live": <NUMBER OF SECONDS AFTER WHICH THE KIT IS REMOVED>,
+            "chests": <NUMBER OF CHESTS IN DROP>,
+            "minItems": <MINIMUM NUMBER OF ITEMS IN CHEST>,
+            "maxItems": <MAXIMUM NUMBER OF ITEMS IN CHEST>,
+            "items": [
+                {
+                    "id": <MATERIAL ID OR NAME>,
+                    "data": <ITEM DATA>,
+                    "chance": <ITEM DROP CHANCE>,
+                    "amount": <THE AMOUNT OF ITEMS IN A STACK>,
+                    "nbt": <THE ITEM NBT DATA>
+                },
+                (...)
+            ]
         },
         (...)
     ]
