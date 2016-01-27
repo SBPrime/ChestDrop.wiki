@@ -55,6 +55,7 @@ All kits are stored in **kits.json** file. File structure:
     [
         {
             "name": "THE KIT NAME",
+            "group": "THE KIT GROUP",
             "displayName": "THE KIT DISPLAY NAME",
             "world": "THE KIT REGION WORLD",
             "region": [MIN_X, MIN_Z, MAX_X, MAX_Z],
