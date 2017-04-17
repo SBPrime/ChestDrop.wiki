@@ -59,6 +59,7 @@ All kits are stored in **kits.json** file. File structure:
             "displayName": "THE KIT DISPLAY NAME",
             "world": "THE KIT REGION WORLD",
             "region": [MIN_X, MIN_Z, MAX_X, MAX_Z],
+            "region": [MIN_X, MIN_Y, MIN_Z, MAX_X, MAX_Y, MAX_Z],
             "interval": <KIT DROP INTERVAL IN SECONDS>,
             "live": <NUMBER OF SECONDS AFTER WHICH THE KIT IS REMOVED>,
             "chests": <NUMBER OF CHESTS IN DROP>,
@@ -78,3 +79,10 @@ All kits are stored in **kits.json** file. File structure:
         (...)
     ]
 
+As you can see you have two options to define the kit drop region:
+1. You can specify only the rectangle:
+            "region": [MIN_X, MIN_Z, MAX_X, MAX_Z]
+2. You can specify the full cuboid:
+            "region": [MIN_X, MIN_Y, MIN_Z, MAX_X, MAX_Y, MAX_Z]
+
+The above json is only an example, in your production configuration you need to use only 1 region entry!
